@@ -1,0 +1,38 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFrameworks>net9.0;net8.0;net6.0</TargetFrameworks>
+    <RootNamespace>OutputTestCoverage</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <VersionPrefix>0.1.0</VersionPrefix>
+
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>output-test-coverage</ToolCommandName>
+    <PackageOutputPath>./nupkg</PackageOutputPath>
+    <PackageId>OutputTestCoverage</PackageId>
+    <Authors>Ivan Masmitjà</Authors>
+    <Company>Ivan Masmitjà</Company>
+    <Description>Reads the coverage report generated with --collect:"XPlat Code Coverage" and outputs the TOTAL_COVERAGE. Useful in CI/CD to generate the coverage badge.</Description>
+    <Title>OutputTestCoverage</Title>
+    <PackageProjectUrl>https://github.com/imasm/OutputTestCoverage</PackageProjectUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <RepositoryUrl>https://github.com/imasm/OutputTestCoverage</RepositoryUrl>
+    <PackageTags>dotnet;tool;coverage;badge;</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\LICENSE.md">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+    <None Include="..\README.md">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+  </ItemGroup>
+
+</Project>
